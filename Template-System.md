@@ -4,4 +4,4 @@ You can use the included template as an example to start. It's in the plugin's t
 `[catlist id=1 template=templatename]`  
 If the template file were templatename.php.
 
-You can have as many different templates as you want, and use them in different pages and posts. The template code is pretty well documented, so if you're a bit familiar with HTML and PHP, you'll have no problems creating your own template. I'm planning on reworking the template system in order to have a really user friendly way to create templates.
+You can have as many different templates as you want, and use them in different pages and posts. The template code is pretty well documented, so if you're a bit familiar with HTML and PHP, you'll have no problems creating your own template.

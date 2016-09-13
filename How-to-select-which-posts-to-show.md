@@ -38,6 +38,21 @@ When using List Category Posts whithout a category id, name or slug, it will pos
 
 * **monthnum** and **year** - List posts from a certain year or month. You can use these together or independently. Example: `[catlist year=2015]` will list posts from the year 2015. `[catlist monthnum=8]` will list posts published in August of every year. `[catlist year=2012 monthnum=12]` will list posts from December 2012.
 
+* **date ranges** - You can also use date ranges for listing posts. For example "list every post after March 14th, 2005". The parameters are: ```after, after_year, after_month, after_day, before, before_year, before_month,  before_day```. These parameters are used to specify data_query arguments (see: [the codex](https://codex.wordpress.org/Class_Reference/WP_Query#Date_Parameters)).  
+
+     If you want to list all the posts before a given date, say `Jun 17th, 2007` you can use these two options:  
+     `[catlist before_year=2007 before_month=06 before_day=17]`  
+     Or you can use the `before` parameter with a [strtotime()-compatible string](http://php.net/manual/en/datetime.formats.date.php):  
+     `[catlist before='2007/06/17']`  
+
+     The same works for posts after a given date, you can use:  
+     `[catlist after_year=2007 after_month=06 after_day=17]`  
+     Or just `after` with a [strtotime()-compatible string](http://php.net/manual/en/datetime.formats.date.php):  
+     `[catlist after='2007/06/17']`  
+
+    `after` takes priority over `after_year`, `after_month`, and `after_day`.  
+    `before` takes priority over `before_year`, `before_month`, and `before_day`.  
+
 * **search** - List posts that match a search term. `[catlist search="The Cake is a lie"]`
 
 * **excludeposts** - IDs of posts to exclude from the list. Use 'this' to exclude the current post. Ex: `[catlist excludeposts=this,12,52,37]`

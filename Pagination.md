@@ -41,8 +41,8 @@ update the plugin.
 
 The current page in pagination has its own CSS class:
 
-`
+```
 <li class='lcp_currentpage'>current_page</li>
-`
+```
 
 So you can style the current page number differently if you want to.

@@ -41,8 +41,12 @@ update the plugin.
 
 The current page in pagination has its own CSS class:
 
-```
-<li class='lcp_currentpage'>current_page</li>
-```
+`<li class='lcp_currentpage'>current_page</li>`
 
-So you can style the current page number differently if you want to.
+"Previous" and "next" buttons in pagination navigation have their own classes too:
+
+`<li class='lcp_nextlink'>>></li>`
+
+`<li class='lcp_prevlink'><<</li>`
+
+So you can style the current page number and "next"/"previous" buttons differently if you want to.

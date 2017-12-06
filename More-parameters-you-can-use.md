@@ -121,6 +121,7 @@
     </a>
     Hello World
   </li>
+</ul>
 ```
 
 * **display_id** - Set it to yes to show the Post's ID next to the post title: `[catlist id=3 display_id=yes]`

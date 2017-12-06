@@ -113,7 +113,7 @@
     Ex: `[catlist numberposts=-1
     post_suffix="Hello World"]` will create something like:
 
-    ```html
+```html
 <ul class="lcp_catlist" id=lcp_instance_0>
   <li>
     <a href="http://127.0.0.1:8080/wordpress/?p=42" title="WordPress">

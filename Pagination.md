@@ -43,10 +43,10 @@ The current page in pagination has its own CSS class:
 
 `<li class='lcp_currentpage'>current_page</li>`
 
-"Previous" and "next" buttons in pagination navigation have their own classes too:
+"Previous" and "next" links in pagination navigation have their own classes too:
 
-`<li class='lcp_nextlink'>>></li>`
+`<a href="[next page URL]" class='lcp_nextlink'>>></a>`
 
-`<li class='lcp_prevlink'><<</li>`
+`<a href="[previous page URL]" class='lcp_prevlink'><<</a>`
 
 So you can style the current page number and "next"/"previous" buttons differently if you want to.

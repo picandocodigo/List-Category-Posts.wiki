@@ -29,7 +29,7 @@ in the pagination navigation. Use the following params:
  * **pagination_next** - Replace the ">>" characters in the "next"
  button in the pagination navigation with a custom text.
 
-You can also set a default value for pagination in the Options Page. This will apply every time you use the shortcode. You can override the option by using `pagination='yes'` and `pagination='no'` in the shortcode.
+You can also set a default value for pagination in the Options Page. This will apply every time you use the shortcode. You can override the option by using `pagination='yes'` and `pagination='no'` in the shortcode. _Note_: for full backward compatibility `pagination='true'` and `pagination='false'` work as well.
 
 ## Changing the pagination CSS
 

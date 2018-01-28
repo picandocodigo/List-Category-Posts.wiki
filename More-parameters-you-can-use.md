@@ -92,6 +92,10 @@
 
 * **catlink** - Show the title of the category with a link to the category. Use the **catlink_string** option to change the link text. Default is 'no'. Ex: `[catlist catlink=yes]`. The way it's programmed, it should only display the title for the first category you chose, and include the posts from all of the categories. I thought of this parameter mostly for using several shortcodes on one page or post, so that each group of posts would have the title of that group's category. If you need to display several titles with posts, you should use one [catlist] shortcode for each category you want to display.
 
+* **catlink_tag** - Specify the tag used for catlink.  Must be specified to use **catlink_class**
+
+* **catlink_class** - Specify the class used for catlink.  Must specify **catlink_tag**.  Defaults to the empty string (no special class).
+
 * **category_description** Show the category description wrapped in a p tag: `[catlist id=1 category_description='yes']`
 
 * **catname** - Show the title of the category (or categories), works exactly as `catlink`, but it doesn't add a link to the category.

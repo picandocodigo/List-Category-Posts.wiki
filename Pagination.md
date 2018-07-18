@@ -21,6 +21,18 @@ Example:
 
 `[catlist id=5 numberposts=15 pagination=yes instance=2]`
 
+## Bookmarks in pagination links
+
+Pagination links are automatically appended with bookmarks to the list they are part of, i.e. lcp_instance. While this is desirable by many users, it can cause a real mess in many (badly written 😉 ) themes and plugins. So @zymeth25 proposed the `pagination_bookmarks` shortcode parameter. If present and set to `no` the plugin won't append bookmarks to pagination URLs.
+
+Default example link
+`http://example.org?lcp_page0=2#lcp_instance_0`
+
+With `pagination_bookmarks=no`
+`http://example.org?lcp_page0=2`
+
+## Next and Previous buttons
+
 You can customize what to show for the "next" and "previous" buttons
 in the pagination navigation. Use the following params:
 
@@ -28,6 +40,8 @@ in the pagination navigation. Use the following params:
  button in the pagination navigation with a custom text.
  * **pagination_next** - Replace the ">>" characters in the "next"
  button in the pagination navigation with a custom text.
+
+## Default Options
 
 You can also set a default value for pagination in the Options Page. This will apply every time you use the shortcode. You can override the option by using `pagination='yes'` and `pagination='no'` in the shortcode. _Note_: for full backward compatibility `pagination='true'` and `pagination='false'` work as well.
 

@@ -54,7 +54,7 @@ When using List Category Posts whithout a category id, name or slug, it will pos
     `after` takes priority over `after_year`, `after_month`, and `after_day`.  
     `before` takes priority over `before_year`, `before_month`, and `before_day`.  
 
-* **search** - List posts that match a search term. `[catlist search="The Cake is a lie"]`
+* **search** - List posts that match a search term. `[catlist search="The Cake is a lie"]` Prepending a term with a hyphen will exclude posts matching that term. `[catlist search="-dog cat"]` will list posts that match 'cat' but not 'dog'.
 
 * **excludeposts** - IDs of posts to exclude from the list. Use 'this' to exclude the current post. Ex: `[catlist excludeposts=this,12,52,37]`
 

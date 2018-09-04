@@ -26,7 +26,11 @@ When using List Category Posts whithout a category id, name or slug, it will pos
 * **tags** - Tag support, display posts from a certain tag. You can use an "OR" relationship `[catlist tags="nintendo,sega"]` or "AND" relationship (posts that belong to all of the listed tags): `[catlist tags="nintendo+sega"]`. 
     * The plugin _does_ support multi-word tags like "textual analysis" but you must use a hyphenated tag in the shortcode: `[catlist tags="textual-analysis"]`.
 
-* **taxonomy** - You can select posts using custom taxonomies. You need to set the taxonomy and the terms: `[catlist taxonomy='person' terms='bob']`.
+* **taxonomy** - You can select posts using custom taxonomies. There are two ways of selecting taxonomies:
+    * *Single taxonomy* - you need to set the taxonomy and the terms: `[catlist taxonomy='person' terms='bob']`. It supports both the "IN" and "AND" logical relationships between each inner taxonomy. For the "AND" relationship, separate terms with a plus sign: `[catlist taxonomy='topic' terms='topic1+topic2']`. For the "OR" relationship, separate terms with a comma: `[catlist taxonomy='topic' terms='topic1,topic2']`.
+    * *Multiple taxonomies* - you can use multiple taxonomy terms in one shortcode like this:
+        * OR – `taxonomies_or="tax1:{term1_1,term1_2};tax2:{term2_1,term2_2,term2_3}"`
+        * AND – `taxonomies_and="tax1:{term1_1,term1_2};tax2:{term2_1,term2_2,term2_3}"`
 
 * **currenttags** - Display posts from the current post's tags (won't
     work on pages since they have no tags). Pass it the 'yes' string for it to work: `[catlist currenttags="yes"]`

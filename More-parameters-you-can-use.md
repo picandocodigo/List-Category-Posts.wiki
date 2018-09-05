@@ -116,17 +116,16 @@
     String after every post title.
     Ex: `[catlist numberposts=-1
     post_suffix="Hello World"]` will create something like:
-
-```html
-<ul class="lcp_catlist" id=lcp_instance_0>
-  <li>
-    <a href="http://127.0.0.1:8080/wordpress/?p=42" title="WordPress">
-      WordPress
-    </a>
-    Hello World
-  </li>
-</ul>
-```
+    ```html
+    <ul class="lcp_catlist" id=lcp_instance_0>
+      <li>
+        <a href="http://127.0.0.1:8080/wordpress/?p=42" title="WordPress">
+          WordPress
+        </a>
+        Hello World
+      </li>
+    </ul>
+    ```
 
 * **display_id** - Set it to yes to show the Post's ID next to the post title: `[catlist id=3 display_id=yes]`
 

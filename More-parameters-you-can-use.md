@@ -177,18 +177,19 @@ Will print the value of the Custom Field "Mood" but not the text
 
     You can use a different class by using the *class* parameter.
 
-    You can create your own template file (Check **Template System**
-    further down this document) and pass it as a parameter here. The
+    You can create your own template file (Check [Template System](https://github.com/picandocodigo/List-Category-Posts/wiki/Template-System))
+    and pass it as a parameter here. The
     parameter is the template name without the extension. For example
     for `mytemplate.php`, the value would be `mytemplate`.
 
     You can also pass these two parameters which yield different
     results:
-      * `div` - This will output a div with the `lcp_catlist` class
+
+  * `div` - This will output a div with the `lcp_catlist` class
     (or one you pass as a parameter with the `class` argument). The
     posts will be displayed between p tags. `[catlist template=div]`
 
-      * `ol` - This will output an ordered list with the `lcp_catlist`
+  * `ol` - This will output an ordered list with the `lcp_catlist`
       css class (or the one you pass as a parameter with the `class`
       argument) and each post will be a list item inside the ordered list. `[catlist template=ol]`.
 

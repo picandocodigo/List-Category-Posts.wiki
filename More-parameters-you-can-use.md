@@ -4,12 +4,7 @@
     The title is not displayed if the list is empty. Set to the empty string
     (default value) to disable.
     Example: `[catlist conditional_title="Other posts"]`.
-
-* **conditional_title_tag** - Specify the tag used for the conditional title.
-    Defaults to 'h3'.
-
-* **conditional_title_class** - Specify the class used for the conditional
-    title. Defaults to the empty string (no special class).
+    You can set a css class and an html tag to wrap the title in with `conditional_title_class` and `conditional_title_tag` (see [HTML & CSS Customization](https://github.com/picandocodigo/List-Category-Posts/wiki/HTML-&-CSS-Customization)). Tag defaults to `h3`.
 
 * **orderby** - To customize the order. Valid values are:
   * **author** - Sort by the numeric author IDs.
@@ -46,18 +41,16 @@
 
 * **date** - Display post's date next to the title. Default is 'no',
     use date=yes to activate it. You can set a css class and an html
-    tag to wrap the date in with `date_class` and `date_tag` (see HTML
-    & CSS Customization further below).
+    tag to wrap the date in with `date_class` and `date_tag` (see [HTML & CSS Customization](https://github.com/picandocodigo/List-Category-Posts/wiki/HTML-&-CSS-Customization)).
 
 * **date_modified** - Display the date a post was last modified next
     to the title. You can set a css class and an html tag to wrap the
     date in with `date_modified_class` and `date_modified_tag` (see
-    HTML & CSS Customization further below).
+    [HTML & CSS Customization](https://github.com/picandocodigo/List-Category-Posts/wiki/HTML-&-CSS-Customization)).
 
 * **author** - Display the post's author next to the title. Default is
     'no', use author=yes to activate it. You can set a css class and an html
-    tag to wrap the author name in with `author_class` and `author_tag` (see HTML
-    & CSS Customization further below).
+    tag to wrap the author name in with `author_class` and `author_tag` (see [HTML & CSS Customization](https://github.com/picandocodigo/List-Category-Posts/wiki/HTML-&-CSS-Customization)).
 
     When displaying the post author, you can also display a link to the
     author's page. The following parameter **only works if author=yes
@@ -72,9 +65,11 @@
 
   If you use `excerpt=yes`, the separate excerpt or content will be limited to the number of words set by the *excerpt_size* parameter (55 words by default).
 
-  If you use `excerpt=full` the plugin will act more like Wordpress. If the post has a separate excerpt, it will be used in full. Otherwise if the content has a &lt;!--more--&gt; tag then the excerpt will be the text before this tag, and if there is no &lt;!--more--&gt; tag then the result will be the same as `excerpt=yes`.
+  If you use `excerpt=full` the plugin will act more like Wordpress. If the post has a separate excerpt, it will be used in full. Otherwise if the content has a `<!--more-->` tag then the excerpt will be the text before this tag, and if there is no `<!--more-->` tag then the result will be the same as `excerpt=yes`.
 
   If you want the automatically generated excerpt to respect your theme's allowed HTML tags, you should use `excerpt_strip=no`, otherwise the HTML tags are automatically stripped.
+
+  You can set a css class and an html tag to wrap the excerpt in with `excerpt_class` and `excerpt_tag` (see [HTML & CSS Customization](https://github.com/picandocodigo/List-Category-Posts/wiki/HTML-&-CSS-Customization)).
 
 * **excerpt_size** - Set the number of *words* to display from the excerpt. Default is 55. Eg: `excerpt_size=30`
 
@@ -90,7 +85,10 @@
 
     * `full` - Show the full content of the post regardless of whether there is a &lt;!--more--&gt; tag in the post. Ex: `[catlist content=full]`
 
+  You can set a css class and an html tag to wrap the content in with `content_class` and `content_tag` (see [HTML & CSS Customization](https://github.com/picandocodigo/List-Category-Posts/wiki/HTML-&-CSS-Customization)).
+
 * **catlink** - Show the title of the category with a link to the category. Use the **catlink_string** option to change the link text. Default is 'no'. Ex: `[catlist catlink=yes]`. The way it's programmed, it should only display the title for the first category you chose, and include the posts from all of the categories. I thought of this parameter mostly for using several shortcodes on one page or post, so that each group of posts would have the title of that group's category. If you need to display several titles with posts, you should use one [catlist] shortcode for each category you want to display.
+You can set a css class and an html tag to wrap the link in with `catlink_class` and `catlink_tag` (see [HTML & CSS Customization](https://github.com/picandocodigo/List-Category-Posts/wiki/HTML-&-CSS-Customization)). Tag defaults to `strong`.
 
 * **catlink_tag** - Specify the tag used for catlink.  Must be specified to use **catlink_class**
 
@@ -103,6 +101,7 @@
 * **category_count** -  Shows the posts count in that category, only works when using the **catlink** option: `[catlist name=nintendo catlink=yes category_count=yes]`
 
 * **comments** - Show comments count for each post. Default is 'no'. Ex: `[catlist comments=yes]`.
+You can set a css class and an html tag to wrap the comments count in with `comments_class` and `comments_tag` (see [HTML & CSS Customization](https://github.com/picandocodigo/List-Category-Posts/wiki/HTML-&-CSS-Customization)).
 
 * **thumbnail** - Show post thumbnail (http://markjaquith.wordpress.com/2009/12/23/new-in-wordpress-2-9-post-thumbnail-images/). Default is 'no'. Ex: `[catlist thumbnail=yes]`.
 
@@ -194,6 +193,7 @@ Will print the value of the Custom Field "Mood" but not the text
       argument) and each post will be a list item inside the ordered list. `[catlist template=ol]`.
 
 * **morelink** - Include a "more" link to access the category archive for the category. The link is inserted after listing the posts. It receives a string of characters as a parameter which will be used as the text of the link. Example: `[catlist id=38 morelink="Read more"]`
+You can set a css class and an html tag to wrap the link in with `morelink_class` and `morelink_tag` (see [HTML & CSS Customization](https://github.com/picandocodigo/List-Category-Posts/wiki/HTML-&-CSS-Customization)).
 
 * **posts_morelink** - Include a "read more" link after each post. It receives a string of characters as a parameter which will be used as the text of the link. Example: `[catlist id=38 posts_morelink="Read more about this post"]`
 

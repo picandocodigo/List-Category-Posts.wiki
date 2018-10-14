@@ -87,7 +87,7 @@
 
   You can set a css class and an html tag to wrap the content in with `content_class` and `content_tag` (see [HTML & CSS Customization](https://github.com/picandocodigo/List-Category-Posts/wiki/HTML-&-CSS-Customization)).
 
-* **catlink** - Show the title of the category with a link to the category. Use the **catlink_string** option to change the link text. Default is 'no'. Ex: `[catlist catlink=yes]`. The way it's programmed, it should only display the title for the first category you chose, and include the posts from all of the categories. I thought of this parameter mostly for using several shortcodes on one page or post, so that each group of posts would have the title of that group's category. If you need to display several titles with posts, you should use one [catlist] shortcode for each category you want to display.
+* **catlink** - Show the title of the category with a link to the category. Use the **catlink_string** option to change the link text. Default is 'no'. Ex: `[catlist catlink=yes]`. When using more than one category a title of each of them is displayed.
 You can set a css class and an html tag to wrap the link in with `catlink_class` and `catlink_tag` (see [HTML & CSS Customization](https://github.com/picandocodigo/List-Category-Posts/wiki/HTML-&-CSS-Customization)). Tag defaults to `strong`.
 
 * **catlink_tag** - Specify the tag used for catlink.  Must be specified to use **catlink_class**
@@ -96,7 +96,7 @@ You can set a css class and an html tag to wrap the link in with `catlink_class`
 
 * **category_description** Show the category description wrapped in a p tag: `[catlist id=1 category_description='yes']`
 
-* **catname** - Show the title of the category (or categories), works exactly as `catlink`, but it doesn't add a link to the category.
+* **catname** - Show the title of the category (or categories), works exactly as `catlink`, but it doesn't add a link to the category. You can also use `catlink_tag` and `catlink_class` with this parameter.
 
 * **category_count** -  Shows the posts count in that category, only works when using the **catlink** option: `[catlist name=nintendo catlink=yes category_count=yes]`
 

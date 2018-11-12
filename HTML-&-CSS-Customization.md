@@ -8,6 +8,8 @@ By default, the plugin lists the posts in an unordered list with the
 So if you want to customize the appearance of the List Category Posts
 lists, you can just edit the lcp_catlist class in your theme's CSS.
 
+Additionally, the `li` element containing the link to the current post always gets the `current` CSS class.
+
 You can also customize what HTML tags different elements will be
 surrounded with, and set a CSS class for this element, or just a CSS class
 which will wrap the element with a `span` tag.

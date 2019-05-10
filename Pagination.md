@@ -45,7 +45,7 @@ in the pagination navigation. Use the following params:
 
 You can also set a default value for pagination in the Options Page. This will apply every time you use the shortcode. You can override the option by using `pagination='yes'` and `pagination='no'` in the shortcode. _Note_: for full backward compatibility `pagination='true'` and `pagination='false'` work as well.
 
-## Dynamic pagination
+## Pagination padding
 
 You can customize how many pages to show in the pagination with the `pagination_padding` parameter. When using `[catlist pagination=yes]`, we get a pagination like this:
 

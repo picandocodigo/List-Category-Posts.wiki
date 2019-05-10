@@ -45,6 +45,20 @@ in the pagination navigation. Use the following params:
 
 You can also set a default value for pagination in the Options Page. This will apply every time you use the shortcode. You can override the option by using `pagination='yes'` and `pagination='no'` in the shortcode. _Note_: for full backward compatibility `pagination='true'` and `pagination='false'` work as well.
 
+## Dynamic pagination
+
+You can customize how many pages to show in the pagination with the `pagination_padding` parameter. When using `[catlist pagination=yes]`, we get a pagination like this:
+
+> **1** 2 3 4 5 6 ... 40 >>
+
+If we go to page 12, we see 5 more pages to each side:
+
+> << 1 ... 7 8 9 10 11 **12** 13 14 15 16 17 ... 40 >>
+
+With `pagination_padding`, we can customize the amount of pages for each side. So `[catlist pagination=yes pagination_padding=2]` will show this:
+
+> << 1 ... 10 11 **12** 13 14 ... 40 >>
+
 ## Changing the pagination CSS
 
 If you want to customize the way the pagination is displayed, you can

@@ -5,14 +5,11 @@ By default, the plugin lists the posts in an unordered list with the
 <ul class="lcp_catlist">
 ```
 
-So if you want to customize the appearance of the List Category Posts
-lists, you can just edit the lcp_catlist class in your theme's CSS.
+So if you want to customize the appearance of the List Category Posts lists, you can just edit the lcp_catlist class in your theme's CSS.
 
 Additionally, the `li` element containing the link to the current post always gets the `current` CSS class.
 
-You can also customize what HTML tags different elements will be
-surrounded with, and set a CSS class for this element, or just a CSS class
-which will wrap the element with a `span` tag.
+You can also customize what HTML tags different elements will be surrounded with, and set a CSS class for this element, or just a CSS class which will wrap the element with a `span` tag.
 
 The customizable elements (so far) are: author, catlink (category link), comments, content, customfield, date, excerpt, morelink ("Read More" link), thumbnail and title (post title).
 
@@ -64,4 +61,10 @@ Will produce:
 <a href="http://localhost:8080/?p=1016" title="Featured Image (Vertical)">
     <img src="http://localhost:8080/wp-content/uploads/2013/03/featured-image-vertical-150x150.jpg" class="lcp_thumbnail wp-post-image" alt="Vertical Featured Image" srcset="http://localhost:8080/wp-content/uploads/2013/03/featured-image-vertical-150x150.jpg 150w, http://localhost:8080/wp-content/uploads/2013/03/featured-image-vertical-100x100.jpg 100w" sizes="(max-width: 767px) 89vw, (max-width: 1000px) 54vw, (max-width: 1071px) 543px, 580px" width="150" height="150">
 </a>
+```
+
+## Private posts
+When logged in as an admin, you'll see the text `private` next to a post's title if it's a private post. You can customize the `.lcp_private` class in your theme's CSS for the display of this text, since it's published with the following html:
+```html
+<span class="lcp_private"> private</span>
 ```

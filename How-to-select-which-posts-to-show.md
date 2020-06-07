@@ -21,7 +21,7 @@ When using List Category Posts whithout a category id, name or slug, it will pos
 * **child_categories** - Exclude/include posts from the child categories. By default they are included. If you have a "Parent Category" and you use: `[catlist name="Parent Category"]`, you'll see posts from it's child categories as if they were posts from the same category. You can use this parameter to exclude these posts: `[catlist name="Parent Category" child_categories=false]`.
 
 * **author_posts** - Get posts by author. Use 'user_nicename' (NOT
-    name). Example: `[catlist author_posts="fernando"]`
+    name). Example: `[catlist author_posts="fernando"]`. If you want to select posts from several authors, you need to use the author id instead. You can find the id for each author in `wp-admin/users.php`. It needs to be a comma separated value, example: `[catlist author_posts="1,2"]`
 
 * **tags** - Tag support, display posts from a certain tag. You can use an "OR" relationship `[catlist tags="nintendo,sega"]` or "AND" relationship (posts that belong to all of the listed tags): `[catlist tags="nintendo+sega"]`. 
     * The plugin _does_ support multi-word tags like "textual analysis" but you must use a hyphenated tag in the shortcode: `[catlist tags="textual-analysis"]`.

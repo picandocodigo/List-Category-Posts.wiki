@@ -138,7 +138,7 @@ You can set a css class and an html tag to wrap the comments count in with `comm
 ```
 
 * **customfield_display** - Display custom field(s). You can specify
-    many fields to show, separating them with a coma. If you want to
+    many fields to show, separating them with a comma. If you want to
     display just the value and not the name of the custom field, use
     `customfield_display_name` and set it to no.
     By default, the custom fields will show inside a div with a

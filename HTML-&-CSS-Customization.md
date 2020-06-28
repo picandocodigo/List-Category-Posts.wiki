@@ -14,7 +14,7 @@ You can also customize what HTML tags different elements will be surrounded with
 The customizable elements (so far) are: author, catlink (category link), comments, content, customfield, date, excerpt, morelink ("Read More" link), thumbnail and title (post title).
 
 The parameters are:
-`author_tag`, `author_class`, `catlink_tag`, `catlink_class`, `comments_tag`, `comments_class`, `conditional_title_tag`, `conditional_title_class`, `content_tag`, `content_class`, `date_tag`, `date_class`, `date_modified_tag`, `date_modified_class`, `excerpt_tag`, `excerpt_class`, `morelink_tag`, `morelink_class`, `thumbnail_class`, `title_tag`, `title_class`, `posts_morelink_class`, `customfield_tag`, `customfield_class`
+`author_tag`, `author_class`, `catlink_tag`, `catlink_class`, `comments_tag`, `comments_class`, `conditional_title_tag`, `conditional_title_class`, `content_tag`, `content_class`, `date_tag`, `date_class`, `date_modified_tag`, `date_modified_class`, `excerpt_tag`, `excerpt_class`, `morelink_tag`, `morelink_class`, `thumbnail_tag`, `thumbnail_class`, `title_tag`, `title_class`, `posts_morelink_class`, `customfield_tag`, `customfield_class`
 
 So let's say you want to wrap the displayed comments count with the p tag and a "lcp_comments" class, you would do:  
 `[catlist id=7 comments=yes comments_tag=p comments_class=lcp_comments]`  
@@ -62,6 +62,16 @@ Will produce:
     <img src="http://localhost:8080/wp-content/uploads/2013/03/featured-image-vertical-150x150.jpg" class="lcp_thumbnail wp-post-image" alt="Vertical Featured Image" srcset="http://localhost:8080/wp-content/uploads/2013/03/featured-image-vertical-150x150.jpg 150w, http://localhost:8080/wp-content/uploads/2013/03/featured-image-vertical-100x100.jpg 100w" sizes="(max-width: 767px) 89vw, (max-width: 1000px) 54vw, (max-width: 1071px) 543px, 580px" width="150" height="150">
 </a>
 ```
+* the **thumbnail_tag** parameter. It only specifies a tag to wrap the `<img>` element with. If you use `[catlist id=13 thumbnail=yes thumbnail_tag="div" thumbnail_class="lcp_thumbnail"]` you will get the same output as above but it will also be wrapped in a `<div>`. The class is still assigned to the `<img>`, not the `<div>`.
+* the **posts_morelink_class** parameter. The class is assigned to the `<a>` element itself. There is no tag you can specify to wrap the link with.
+
+## Templates
+**IMPORTANT**: If you use custom templates, shortcode parameters regarding tags and classes take precedence over arguments you pass to template methods.
+So, if you have in your template, for example:
+```php
+get_conditional_title('h2', 'my-conditional-title');
+```
+it will work as expected but if you add to your shortcode `conditional_title_tag=h3` and/or `conditional_title_class="another-class"`, these shortcode parameters will take precedence over 'h2' and 'my-conditional-title'.
 
 ## Private posts
 When logged in as an admin, you'll see the text `private` next to a post's title if it's a private post. You can customize the `.lcp_private` class in your theme's CSS for the display of this text, since it's published with the following html:

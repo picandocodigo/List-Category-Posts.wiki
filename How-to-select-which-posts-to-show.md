@@ -5,7 +5,11 @@ The plugin can figure out the category from which you want to list posts in seve
   * **id** - To display posts from a category using the category's id. Ex: `[catlist id=24]`.
 * The *category name or slug*.
   * **name** - To display posts from a category using the category's name or slug. Ex: `[catlist name=mycategory]`. It's a better practice to use the category id. That way, if you change your category's name or slug, you won't have to change your List Category Posts shortcodes or they'll break otherwise. It's also generally safer to use the ID than to deal with strings.
-* *Detecting the current post's category*. You can use the *categorypage* parameter to make it detect the category id of the current post, and list posts from that category. **categorypage** - Set it to "yes" if you want to list the posts from the current post's category. `[catlist categorypage="yes"]`
+* *Detecting the current post's category*. You can use the *categorypage* parameter to make it detect the category IDs of the current post, and list posts from that category.
+  * **categorypage** - Set it to:
+    * "yes" if you want to list the posts from all the current post's categories with OR relationship. `[catlist categorypage="yes"]`
+    * "all" for AND relationship. `[catlist categorypage="all"]`
+    * "other" to get all categories except current categories (with OR relationship). `[catlist categorypage="other"]`
 
 When using List Category Posts whithout a category id, name or slug, it will post the latest posts from **every category** unless you filter out which posts to show with other parameters.
 

@@ -79,7 +79,7 @@
     `[catlist id=2 title_limit=50]` will show only the first 50
     characters of the title and add "…" at the end.
 
-* **content** - **WARNING**: If you want to show the content on your listed posts, you might want to do this from a new [Page Template](http://codex.wordpress.org/Page_Templates) or a [Custom Post Type](http://codex.wordpress.org/Post_Types#Custom_Post_Type_Templates) template. Using this parameter is discouraged, you can have memory issues as well as infinite loop situations when you're displaying a post that's using List Category Posts. You have been warned. Usage:
+* **content** - **WARNING**: If you want to show the content on your listed posts, you might want to do this from a new [Page Template](https://developer.wordpress.org/themes/template-files-section/page-template-files/) or a [Custom Post Type Template](https://developer.wordpress.org/themes/template-files-section/custom-post-type-template-files/). Using this parameter is discouraged, you can have memory issues as well as infinite loop situations when you're displaying a post that's using List Category Posts. You have been warned. Usage:
 
     * `yes` - Show the excerpt or full content of the post. If there's a &lt;!--more--&gt; tag in the post, then it will behave just as WordPress does: only show the content previous to the more tag. Default is 'no'. Ex: `[catlist content=yes]`
 

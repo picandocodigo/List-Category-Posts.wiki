@@ -66,6 +66,8 @@ l get today's date dynamically and display only old posts. More examples:
 
 * **excludeposts** - IDs of posts to exclude from the list. Use 'this' to exclude the current post. Ex: `[catlist excludeposts=this,12,52,37]`
 
+* **includeposts** - IDs of posts to include in the list. Ex: `[catlist includeposts="2,97"]
+
 * **offset** - You can displace or pass over one or more initial posts which would normally be collected by your query through the use of the offset parameter.
 
 * **post_type** - The type of post to show. Available options are: post - Default, page, attachment, any - all post types. You can use several types, example: `[catlist post_type="page,post" numberposts=-1]`

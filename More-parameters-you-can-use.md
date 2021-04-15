@@ -69,6 +69,8 @@
 
   If you want the automatically generated excerpt to respect your theme's allowed HTML tags, you should use `excerpt_strip=no`, otherwise the HTML tags are automatically stripped.
 
+  Both `excerpt=yes` and `excerpt=full` are passed to `the_excerpt` filters. **Note** that before v0.84 this only applied to `excerpt=yes`.
+
   You can set a css class and an html tag to wrap the excerpt in with `excerpt_class` and `excerpt_tag` (see [HTML & CSS Customization](https://github.com/picandocodigo/List-Category-Posts/wiki/HTML-&-CSS-Customization)).
 
 * **excerpt_size** - Set the number of *words* to display from the excerpt. Default is 55. Eg: `excerpt_size=30`

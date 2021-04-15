@@ -11,10 +11,10 @@ Additionally, the `li` element containing the link to the current post always ge
 
 You can also customize what HTML tags different elements will be surrounded with, and set a CSS class for this element, or just a CSS class which will wrap the element with a `span` tag.
 
-The customizable elements (so far) are: author, catlink (category link), comments, content, customfield, date, excerpt, morelink ("Read More" link), thumbnail and title (post title).
+The customizable elements (so far) are: author, category_description, catlink (category link), comments, content, customfield, date, excerpt, morelink ("Read More" link), thumbnail and title (post title).
 
 The parameters are:
-`author_tag`, `author_class`, `catlink_tag`, `catlink_class`, `comments_tag`, `comments_class`, `conditional_title_tag`, `conditional_title_class`, `content_tag`, `content_class`, `date_tag`, `date_class`, `date_modified_tag`, `date_modified_class`, `excerpt_tag`, `excerpt_class`, `morelink_tag`, `morelink_class`, `thumbnail_tag`, `thumbnail_class`, `title_tag`, `title_class`, `posts_morelink_class`, `customfield_tag`, `customfield_class`
+`author_tag`, `author_class`, `category_description_tag`, `category_description_class`, `catlink_tag`, `catlink_class`, `comments_tag`, `comments_class`, `conditional_title_tag`, `conditional_title_class`, `content_tag`, `content_class`, `date_tag`, `date_class`, `date_modified_tag`, `date_modified_class`, `excerpt_tag`, `excerpt_class`, `morelink_tag`, `morelink_class`, `thumbnail_tag`, `thumbnail_class`, `title_tag`, `title_class`, `posts_morelink_class`, `customfield_tag`, `customfield_class`
 
 So let's say you want to wrap the displayed comments count with the p tag and a "lcp_comments" class, you would do:  
 `[catlist id=7 comments=yes comments_tag=p comments_class=lcp_comments]`  

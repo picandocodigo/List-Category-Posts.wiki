@@ -91,3 +91,16 @@ l get today's date dynamically and display only old posts. More examples:
     Default: None.
 
 * **custom fields** - To use custom fields, you must specify two values: customfield_name and customfield_value. `customfield_name` defines the name of the field, and you should choose the values for which you want posts to display. Using this only show posts that contain a custom field with this name and value. Both parameters must be defined, or neither will work. Eg: `[catlist customfield_name="color" customfield_value="green"]` will display posts with the value `green` set on the custom field `color`. This parameter can be used together with `customfield_orderby`, see "[More parameters you can use](https://github.com/picandocodigo/List-Category-Posts/wiki/More-parameters-you-can-use)" for more information.
+
+* **customfield_compare** - Allows for more advanced filtering by custom fields. Can be used together with `customfield_orderby`, `customfield_name` and `customfield_value`. The accepted syntax is `customfield_compare=name,compare,value,type` where:
+  * *name* (required) is the custom field's name
+  * *compare* (required) is one of: `equals`, `not_equals`, `lessthan`, `lessthanequal`, `greaterthan`, `greaterthanequal`, `exists`, `not_exists`
+  * *value* (optional) is the value to check against, it should not be specified when `exists` or `not_exists` comparisons are used
+  * *type* (optional) is one of  `NUMERIC`, `BINARY`, `CHAR`, `DATE`, `DATETIME`, `DECIMAL`, `SIGNED`, `TIME`, `UNSIGNED`. This determines the data type used while comparing values, see [MySQL docs](https://dev.mysql.com/doc/refman/8.0/en/data-types.html) for more information. Defaults to `CHAR` which is fine for most cases but you might want to use `NUMERIC` when comparing numbers.
+  * multiple queries are allowed using `;` as delimiter, e.g. `[catlist customfield_compare=name,compare,value,type;name2,compare2,value2,type2]`. AND relation applies.
+  * **examples** 
+    * `[catlist customfield_compare=myfield,not_equals,Mary]` - select all posts that have custom field `myfield` and its value is not `Mary`
+    * `[catlist customfield_compare=myfield,exists]` - select all posts that have the `myfield` custom field
+    * `[catlist customfield_compare=myfield,lessthan,100,NUMERIC]` - select all posts that have custom field `myfield` and its value (interpreted as a number) is less than 100
+    * `[catlist customfield_compare=myfield,lessthan,100,NUMERIC;mydate,greaterthanequal,2020-01-01,DATE]` - select all posts that have custom field `myfield` and its value (interpreted as a number) is less than 100 **and** have custom field `mydate` and its value (interpreted as a date) is greater than or equal to 2020-01-01
+  * *For advanced users*: you can use regular expressions in `value` if you use `REGEXP` as `compare` but the pattern cannot contain `[`, `]`, `,`, `;` nor other [shortcode-forbidden characters](https://codex.wordpress.org/Shortcode_API#HTML).

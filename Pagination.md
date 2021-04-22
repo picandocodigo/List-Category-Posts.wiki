@@ -21,9 +21,13 @@ Example:
 
 `[catlist id=5 numberposts=15 pagination=yes instance=2]`
 
+## AJAX pagination
+
+Use the [LCP Ajax Pagination](https://wordpress.org/plugins/lcp-ajax-pagination) add-on plugin.
+
 ## Bookmarks in pagination links
 
-Pagination links are automatically appended with bookmarks to the list they are part of, i.e. lcp_instance. While this is desirable by many users, it can cause a real mess in many (badly written 😉 ) themes and plugins. So @zymeth25 proposed the `pagination_bookmarks` shortcode parameter. If present and set to `no` the plugin won't append bookmarks to pagination URLs.
+Pagination links are automatically appended with bookmarks to the list they are part of, i.e. lcp_instance. While this is desirable by many users, it can cause a real mess in many (badly written 😉 ) themes and plugins. So @klemens-st proposed the `pagination_bookmarks` shortcode parameter. If present and set to `no` the plugin won't append bookmarks to pagination URLs.
 
 Default example link
 `http://example.org?lcp_page0=2#lcp_instance_0`

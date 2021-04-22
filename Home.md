@@ -17,3 +17,6 @@ More advanced display customization. Some PHP, HTML and CSS knowledge is needed 
 
 ## [Widget](https://github.com/picandocodigo/List-Category-Posts/wiki/Widget)
 The widget is pretty simple.
+
+## [Compatibility](https://github.com/picandocodigo/List-Category-Posts/wiki/Compatibility)
+Known compatibility issues.

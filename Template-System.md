@@ -9,3 +9,8 @@ If the template file were templatename.php.
 You can have as many different templates as you want, and use them in different pages and posts. The template code is pretty well documented, so if you're a bit familiar with HTML and PHP, you'll have no problems creating your own template.
 
 Please also make sure you are familiar with how [tags and classes assignment works in templates](https://github.com/picandocodigo/List-Category-Posts/wiki/HTML-&-CSS-Customization#templates).
+
+## Examples ##
+
+* [Posts indexed by child categories of one parent category](https://gist.github.com/klemens-st/4cb9f17a4b7a50287f6dc64a68faa3d9)
+* [Indexed alphabetical list of posts](https://gist.github.com/klemens-st/e46ae830e42fb7a200306cfaa87ba18a)

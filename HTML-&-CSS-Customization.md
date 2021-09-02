@@ -43,14 +43,14 @@ If you only use the **title_class** parameter, the CSS class will be assigned to
 `[catlist id=1 title_class="lcp_title"]`  
 Will produce:
 ```html
-<a href="http://127.0.0.1/wordpress/?p=38" title="Test" class="lcp_title">Test</a>
+<a href="http://127.0.0.1/wordpress/?p=38" class="lcp_title">Test</a>
 ```
 But if you use both:  
 `[catlist numberposts=5 title_class=lcp_title title_tag=h4]`  
 You will get:
 ```html
 <h4 class="lcp_title">
-    <a title="Hipchat" href="http://127.0.0.1:8080/wordpress/?p=40"></a>
+    <a href="http://127.0.0.1:8080/wordpress/?p=38">Test</a>
 </h4>
 ```
 * the **thumbnail_class** parameter.

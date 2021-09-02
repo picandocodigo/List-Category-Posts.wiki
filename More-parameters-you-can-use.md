@@ -23,11 +23,13 @@
   * **title** - Sort by title.
   * **type** - Sort by type. Ex: `[catlist name=mycategory orderby=date]`
 
-* **customfield_orderby** - You can order the posts by a custom field. For example: `[catlist numberposts=-1 customfield_orderby=Mood order=desc]` will list all the posts with a "Mood" custom field. This parameter can be used toghether with `customfield_name` and `customfield_value`, you can use those parameters to select posts and then `customfield_orderby` to sort by this or another custom field.  Remember the default order is descending, more on order:
+* **customfield_orderby** - You can order the posts by a custom field. For example: `[catlist numberposts=-1 customfield_orderby=Mood order=desc]` will list all the posts with a "Mood" custom field. This parameter can be used toghether with `customfield_name` and `customfield_value`, you can use those parameters to select posts and then `customfield_orderby` to sort by this or another custom field. For other than alphabetical sorting, you can use the `customfield_orderby_type` parameter. Remember the default order is descending.
+
+* **customfield_orderby_type** - You can use the `customfield_orderby_type` parameter to specify how the values are to be interpreted i.e. select a proper data type: NUMERIC, BINARY, CHAR, DATE, DATETIME, DECIMAL, SIGNED, TIME, UNSIGNED. The default is `CHAR`. For example, if you want to order by a custom field that contains numbers, you should use `customfield_orderby_type=NUMERIC` because the default `CHAR` will parse the values as strings where `2` is a higher value than `10` which is not what you want.
 
 * **order** - How to sort **orderby**. Valid values are:
   * **ASC** - Ascending (lowest to highest).
-  * **DESC** - Descending (highest to lowest). Ex: `[catlist name=mycategory orderby=title order=asc]`
+  * **DESC** - Descending (highest to lowest). This is the default. Ex: `[catlist name=mycategory orderby=title order=asc]`
 
 * **numberposts** - Number of posts to return. Set to 0 to use the max
     number of posts per page. Set to -1 to remove the limit.

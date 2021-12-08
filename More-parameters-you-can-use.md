@@ -200,6 +200,15 @@ Will print the value of the Custom Field "Mood" but not the text
 * **morelink** - Include a "more" link to access the category archive for the category. The link is inserted after listing the posts. It receives a string of characters as a parameter which will be used as the text of the link. Example: `[catlist id=38 morelink="Read more"]`
 You can set a css class and an html tag to wrap the link in with `morelink_class` and `morelink_tag` (see [HTML & CSS Customization](https://github.com/picandocodigo/List-Category-Posts/wiki/HTML-&-CSS-Customization)).
 
+* **posts_cats** - if set to `yes` will enable displaying each post's categories. Use the following parameters to customise this feature:
+    * **posts_cats_prefix** - a string displayed before the categories; defaults to 1 whitespace.
+    * **posts_cats_glue** - a string to insert between the categories; defaults to `, ` (comma and whitespace).
+    * **posts_cats_inner** - html tag to wrap each post's category with, if set will also automatically add classes prefixed with `cat-` based on categories' slugs, e.g. if the slug is 'news' then `posts_cats_inner=span` renders `<span class="cat-news">News</span>`; default: empty
+    * **posts_catlink** - similar to `catlink`, if set to `yes` each category name links to its archive page; disabled by default.
+    * **posts_cats_tag** and **posts_cats_class** - they work just like all other parameters described in [HTML & CSS Customization](https://github.com/picandocodigo/List-Category-Posts/wiki/HTML-&-CSS-Customization), the entire output of this feature is wrapped as specified by these parameters; empty by default.
+
+* **posts_tags**, **posts_tags_prefix**, **posts_tags_glue**, **posts_tags_inner**, **posts_taglink**, **posts_tags_tag**, **posts_tags_class** - these parameters work exactly the same as the feature described above but for posts' tags, not categories.
+
 * **posts_morelink** - Include a "read more" link after each post. It receives a string of characters as a parameter which will be used as the text of the link. Example: `[catlist id=38 posts_morelink="Read more about this post"]`
 
 * **link_target** - Select the `target` attribute for links to posts (target=_blank, _self, _parent, _top, *framename*). Example: `[catlink id=3 link_target=_blank]` will create: `<a href="http://localhost/wordpress/?p=45" title="Test post" target="_blank">Test post</a>`

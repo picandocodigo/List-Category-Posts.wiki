@@ -208,6 +208,8 @@ You can set a css class and an html tag to wrap the link in with `morelink_class
 
 * **link_titles** - Option to display titles without links. If set to `false`, the post titles won't be linking to the article.
 
+* **link_current** - Set to `no` to prevent the current posts title from being wrapped in a link.
+
 * **link_dates** - Option to wrap dates with a link to the post. Set to `true` or `yes` to enable, set to `false` or `no` to disable. Defaults to `false`.
 
 * **main_query** - If set to `no` the plugin will run a [standard secondary loop](https://developer.wordpress.org/reference/classes/wp_query/#standard-loop), the default behavior is to run a main query. You should use it in any LCP shortcode that is *not* intended to generate main content of a page (sidebars, footers, any secondary lists). It will also prevent the query from being affected by main query's conditional tags like `is_category()` etc.

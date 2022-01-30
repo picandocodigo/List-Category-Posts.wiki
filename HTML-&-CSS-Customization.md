@@ -22,6 +22,8 @@ This would produce the following code:
 ```html
 <p class="lcp_comments"> (3)</p>
 ```
+You can use multiple classes like you normally do in HTML:
+`[catlist comments=yes comments_class="opinions comments"]`
 
 Or you just want to style the displayed date, you could wrap it with a span tag:  
 `[catlist name=blog date=yes date_tag=span date_class=lcp_date]`  

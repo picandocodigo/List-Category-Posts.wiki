@@ -27,6 +27,8 @@
 
 * **customfield_orderby_type** - You can use the `customfield_orderby_type` parameter to specify how the values are to be interpreted i.e. select a proper data type: NUMERIC, BINARY, CHAR, DATE, DATETIME, DECIMAL, SIGNED, TIME, UNSIGNED. The default is `CHAR`. For example, if you want to order by a custom field that contains numbers, you should use `customfield_orderby_type=NUMERIC` because the default `CHAR` will parse the values as strings where `2` is a higher value than `10` which is not what you want.
 
+* **keep_orderby_filters** - By default the plugin removes all filters added to the 'posts_orderby' hook to prevent interference from other plugins/themes. While this makes the LCP plugin free from ordering options set elsewhere, it also disables these filters for any element on a page where the LCP plugin is used. Use `keep_orderby_filters=yes` if you want to disable this behaviour, you can then use another plugin for custom ordering.
+
 * **order** - How to sort **orderby**. Valid values are:
   * **ASC** - Ascending (lowest to highest).
   * **DESC** - Descending (highest to lowest). This is the default. Ex: `[catlist name=mycategory orderby=title order=asc]`

@@ -10,6 +10,7 @@ The plugin can figure out the category from which you want to list posts in seve
     * "yes" if you want to list the posts from all the current post's categories with OR relationship. `[catlist categorypage="yes"]`
     * "all" for AND relationship. `[catlist categorypage="all"]`
     * "other" to get all categories except current categories (with OR relationship). `[catlist categorypage="other"]`
+  * as an exception from the rule of using only one method, you can use the **id** parameter together with **categorypage** to exclude selected categories, see below for more information on excluding categories. Ex. `[catlist categorypage=yes id=-3,-4]`
 
 When using List Category Posts whithout a category id, name or slug, it will post the latest posts from **every category** unless you filter out which posts to show with other parameters.
 

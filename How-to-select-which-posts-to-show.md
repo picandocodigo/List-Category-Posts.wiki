@@ -72,7 +72,7 @@ l get today's date dynamically and display only old posts. More examples:
 
 * **includeposts** - IDs of posts to include in the list. Ex: `[catlist includeposts="2,97"]
 
-* **ignore_sticy_posts** - if set to `yes` the plugin ignores all sticky posts, they will still be displayed as regular posts in normal order if they match your filtering options, though. For example, assume we have posts A, B, C, D, E, if post D is sticky, by default WordPress displays D, A, B, C, D, E; with `[catlist ignore_sticky_posts=yes]` you get A, B, C, D, E.
+* **ignore_sticky_posts** - if set to `yes` the plugin ignores all sticky posts, they will still be displayed as regular posts in normal order if they match your filtering options, though. For example, assume we have posts A, B, C, D, E, if post D is sticky, by default WordPress displays D, A, B, C, D, E; with `[catlist ignore_sticky_posts=yes]` you get A, B, C, D, E.
 
 * **cat_sticky_posts** - set to 'yes' to make sticky posts 'stick' when filtering by category. By default, when using `name` or `cat` shortcode parameters, sticky posts that match selected categories are not put at the beginning of the list. This is how all regular WP queries work, not just this plugin, but if you use `cat_sticky_posts=yes` the plugin prepends matching sticky posts like in a default loop.
 

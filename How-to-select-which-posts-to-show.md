@@ -83,7 +83,7 @@ l get today's date dynamically and display only old posts. More examples:
 * **post_status** - use post status, default value is 'publish'. Valid values:
   * **publish** - a published post or page.
   * **pending** - post is pending review.
-  * **draft** - a post in draft status.
+  * **draft** - a post in draft status. Only considered when logged in as an editor or administrator.
   * **auto-draft** - a newly created post, with no content.
   * **future** - a post to publish in the future.
   * **private** - not visible to users who are not logged in.
